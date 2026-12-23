@@ -34,11 +34,10 @@ Adapter power, no battery.
 | VSYS | 16.7 to 16.8 V |
 | NVMe link | 5.0 GT/s x1 |
 
-## Open: display
+## Display validation awaits a replacement 2.2K module
 
-The CM5 sends the right mode, 2256 x 1504 at 60 Hz, and the NCS8803 bridge chip receives it. Linux needs an EDID override because the bridge still presents a 1080p EDID. Two faults remain:
+The CM5 sent 2256 × 1504 at 60 Hz, and the NCS8803 bridge received that timing. Linux used an EDID override because the bridge still advertised 1080p. On the installed panel, hot-plug stayed low, the eDP link never trained, and the screen stayed dark.
 
-- **Backlight.** The supply should reach about 9 V. It stayed below 0.2 V while delivering 1.06 to 1.19 A from a converter rated for 0.6 A.
-- **Panel.** Hot-plug stays low and link training never completes.
+The backlight supply should reach about 9 V. During startup it stayed below 0.2 V while delivering 1.06–1.19 A, before backlight enable or brightness PWM was asserted. With power disconnected, the meter showed continuity across C9163 while the display harness was plugged into J9000. The continuity beep stopped when the harness was unplugged. That check narrowed the fault to the connected display path. The builder reports that testing identified a shorted backlight in the display module itself.
 
-Next check: with everything unplugged, measure TP9123 to ground, then again with J9000 disconnected. If the reading rises, the fault is in the plug, cable or panel. If it doesn't, it's on the board.
+End-to-end validation is on hold until a known-good Framework Laptop 13 **2.2K display module (2256 × 1504, 60 Hz)** is available. With the replacement fitted, the remaining checks are panel hot-plug, successful eDP link training, a stable backlight supply under load, and a visible test pattern.

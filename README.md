@@ -19,7 +19,7 @@ It boots Debian from an NVMe drive inside the laptop, and you can SSH into it. T
 | Main 5 V and 3.3 V rails | Work, on adapter power |
 | Internal USB hub | Works once its EEPROM is programmed |
 | Keyboard and touchpad | Linux sees both; no keypress or touch recorded yet |
-| Display | No picture. The backlight supply is overloaded and the panel never signals hot-plug |
+| Display | CM5 video reaches the bridge. The builder reported a shorted backlight in the tested display module. Validation is on hold until a replacement 2.2K module arrives. |
 | Battery, speakers, webcam, external USB port, suspend | Untested |
 
 Measurements and reworks are in [docs/bringup.md](docs/bringup.md).
