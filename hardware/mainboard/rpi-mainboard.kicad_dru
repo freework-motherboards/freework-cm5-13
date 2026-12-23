@@ -1,0 +1,225 @@
+(version 1)
+
+# Eight-layer mainboard routing rules.
+# Fab profile: JLCPCB JLC08101H-3313 (8 L, 1.0 mm class, 1.013 mm incl. mask, 1 oz outer /
+# 0.5 oz inner, NP-155F, ENIG, epoxy-filled & capped vias). Outer prepreg is the same
+# 3313 / 0.0994 mm as the frozen six-layer contract, so the outer geometries carry over.
+# Layer roles: F sig | In1 GND | In2 slow | In3 power | In4 GND | In5 high speed | In6 GND | B sig.
+# In5 geometry assumes continuous GND on BOTH In4 (2116, 0.1164 mm) and In6 (core, 0.13 mm).
+#
+# Geometry (2D field solve, coupon-confirm before release):
+#   outer USB2      90 ohm  0.130 / 0.130   existing copper re-widthed to 0.151 / 0.167 at its laid pitch (90.0)
+#   outer HDMI/eDP 100 ohm  0.110 / 0.150   existing copper 0.123 / 0.186 (100.0)
+#   outer RF 50 ohm 0.160
+#   PCIe (CM5 -> M.2) is routed at 90 ohm in the '90Ω differential' class together with USB3
+#   (CM5 datasheet 2.3.1; layout decision 2026-09-24, see USB_C_STACKUP_CONTRACT.md). The 85 ohm
+#   row of the contract is superseded; the unused '85Ω differential' class stays unassigned.
+#   In5 USB2        90 ohm  0.100 / 0.145   existing copper 0.100 / 0.144 (89.8)
+#   In5 HDMI/eDP   100 ohm  0.090 / 0.300   100 ohm needs the 0.09 minimum width and a wide gap;
+#                                           existing In5 HDMI/eDP copper is 0.090 / 0.190 = 96 ohm.
+# Optimum dimensions guide routing; local pad neckdowns remain possible (no minimum here).
+# The max on track_width flags copper laid wider than its impedance geometry.
+# KiCad merges same-type rules in file order (later wins) and keeps one skew rule per net.
+
+(rule "USB2 outer 90 ohm geometry"
+  (layer outer)
+  (condition "A.NetClass == 'HS_USB2_90'")
+  (constraint track_width (opt 0.130mm) (max 0.155mm))
+  (constraint diff_pair_gap (opt 0.130mm)))
+
+(rule "HDMI and eDP outer 100 ohm geometry"
+  (layer outer)
+  (condition "A.NetClass == 'HS_HDMI_EDP_100'")
+  (constraint track_width (opt 0.110mm) (max 0.125mm))
+  (constraint diff_pair_gap (opt 0.150mm)))
+
+(rule "USB2 In5 90 ohm geometry"
+  (layer "In5.Cu")
+  (condition "A.NetClass == 'HS_USB2_90'")
+  (constraint track_width (opt 0.100mm) (max 0.105mm))
+  (constraint diff_pair_gap (opt 0.145mm)))
+
+(rule "USB3 and PCIe outer 90 ohm geometry"
+  (layer outer)
+  (condition "A.NetClass == '90Ω differential'")
+  (constraint track_width (opt 0.130mm) (max 0.155mm))
+  (constraint diff_pair_gap (opt 0.130mm)))
+
+# Without this the class would route 0.13/0.13 on In5, which solves to about 79 ohm there.
+(rule "USB3 and PCIe In5 90 ohm geometry"
+  (layer "In5.Cu")
+  (condition "A.NetClass == '90Ω differential'")
+  (constraint track_width (opt 0.100mm) (max 0.105mm))
+  (constraint diff_pair_gap (opt 0.145mm)))
+
+(rule "HDMI and eDP In5 100 ohm geometry"
+  (layer "In5.Cu")
+  (condition "A.NetClass == 'HS_HDMI_EDP_100'")
+  (constraint track_width (opt 0.090mm) (max 0.095mm))
+  (constraint diff_pair_gap (opt 0.300mm)))
+
+(rule "HDMI pair skew"
+  (condition "A.NetName == 'HDMI0_*'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+(rule "USB2 pair skew"
+  (condition "A.NetClass == 'HS_USB2_90'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+# CM5 datasheet 2.3.1 / 2.4.1: USB3 and PCIe intra-pair within 0.1 mm (TUSB8041 11.1.3 #8: 5 mil).
+(rule "USB3 and PCIe pair skew"
+  (condition "A.NetClass == '90Ω differential'")
+  (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+# USB-C dual-row D+/D- (A6/B6, A7/B7 joined at the receptacle): the hub-driven ports get the
+# 50 mil USB2 budget of their controllers (TUSB8041 11.1.3 #8 for J3; Microchip AN26.2 3.6.5
+# practice for the CH335F service port J2). J4 is driven by the CM5 directly and keeps the
+# 0.15 mm class rule above (CM5 datasheet 2.4.2). KiCad keeps one skew rule per net: later wins.
+(rule "USB-C USB2 A/B-row pair skew (hub ports)"
+  (condition "A.NetName == 'J3_USB2_D_*' || A.NetName == 'USB_SERVICE_UP_*'")
+  (constraint skew (max 1.25mm) (within_diff_pairs)))
+
+# Both sides of the series caps: panel side /Display/EDP_* (lanes and AUX) and NCS8803 side.
+(rule "eDP source and panel pair skew"
+  (condition "A.NetName == '*/EDP_*' || A.NetName == 'NCS_EDP_*' || A.NetName == 'NCS_AUX_*'")
+  (constraint skew (max 0.125mm) (within_diff_pairs)))
+
+# HDMI0 after the series caps (C9100-C9107) to the NCS8803: same 0.15 mm as the CM5 side.
+(rule "HDMI post-cap pair skew"
+  (condition "A.NetName == 'NCS_HDMI_*'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+# ---- Layer discipline and spacing for the high-speed classes ----
+# Stack roles: F and B reference In1/In6; In5 is the only inner signal layer for pairs
+# (In4/In6 references). In2 (slow) and In3 (power) give no clean reference; In1/In4/In6 are planes.
+(rule "High-speed pairs use In5 only inside the stack"
+  (layer inner)
+  (condition "(A.NetClass == '90Ω differential' || A.NetClass == 'HS_USB2_90' || A.NetClass == 'HS_HDMI_EDP_100') && A.Layer != 'In5.Cu'")
+  (constraint disallow track))
+
+# TUSB8041 11.1.3 #2: pair-to-pair >= 5 W (0.65 mm outer, 0.5 mm In5) unless GND-guarded; other
+# signals >= 3 W. Warnings only: KiCad resolves one clearance per item pair, and connector and
+# DF40 fanouts cannot meet this. Tracks only, so pads and vias at connectors are not counted.
+# Limited to the three high-speed classes: inDiffPair('*') alone also matches speaker and
+# keyboard nets that merely end in _P/_N.
+(rule "Pair-to-pair spacing, 5 W (warning)"
+  (severity warning)
+  (condition "A.Type == 'Track' && B.Type == 'Track' && (A.NetClass == '90Ω differential' || A.NetClass == 'HS_USB2_90' || A.NetClass == 'HS_HDMI_EDP_100') && B.inDiffPair('*') && !AB.isCoupledDiffPair()")
+  (constraint clearance (min 0.5mm)))
+
+# Approved local exception (2026-10-02): the eDP fan-in between J9000, C9120-C9129 and the
+# U9100 north row, and the post-cap HDMI fan-in between C9100-C9107 and the U9100 south row, stack
+# 3-4 pairs within ~2 mm and cannot hold 5 W. Only inside the two named rule areas EDP_FANIN and
+# HDMI_FANIN may display pairs sit 0.2 mm from another pair; 5 W stays in force everywhere else.
+(rule "Display fan-in pair spacing exception (EDP_FANIN / HDMI_FANIN)"
+  (severity warning)
+  (condition "A.Type == 'Track' && B.Type == 'Track' && A.NetClass == 'HS_HDMI_EDP_100' && B.inDiffPair('*') && !AB.isCoupledDiffPair() && (A.insideArea('EDP_FANIN') || A.insideArea('HDMI_FANIN'))")
+  (constraint clearance (min 0.2mm)))
+
+(rule "Pair to other signal spacing, 3 W (warning)"
+  (severity warning)
+  (condition "A.Type == 'Track' && B.Type == 'Track' && (A.NetClass == '90Ω differential' || A.NetClass == 'HS_USB2_90' || A.NetClass == 'HS_HDMI_EDP_100') && !B.inDiffPair('*') && B.NetName != 'GND'")
+  (constraint clearance (min 0.4mm)))
+
+# 2.5 mm clears the accepted DF40 and M.2 via transitions of the locked PCIe pairs (2.2 mm).
+(rule "Pair uncoupled length (warning)"
+  (severity warning)
+  (condition "A.NetClass == '90Ω differential' || A.NetClass == 'HS_HDMI_EDP_100'")
+  (constraint diff_pair_uncoupled (max 2.5mm)))
+
+
+# ---- JLCPCB 8-layer fabrication limits not expressible as single Board Setup numbers ----
+# (Board Setup already holds: track 0.09 / clearance 0.10, via 0.40/0.20 with 0.10 annular, PTH drill 0.20,
+#  hole-to-copper 0.25, hole-to-hole 0.25, copper-to-edge 0.30, mask dam 0.10, silk 0.15/1.0.)
+
+# Component holes (drill > 0.3 mm) carry JLC's PTH limits. Thermal vias drawn as PTH pads in
+# provider footprints (drill <= 0.3 mm: U5000, U2090, U9005, U13000) are via-class and get the
+# via limits instead (annular 0.10 here, hole-to-copper/hole-to-hole from Board Setup).
+# JLC: 0.45 mm between drilled holes of different nets when a component hole is involved.
+(rule "JLC PTH hole-to-hole different nets"
+  (condition "A.Net != B.Net && ((A.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.3mm) || (B.Pad_Type == 'Through-hole' && B.Hole_Size_X > 0.3mm))")
+  (constraint hole_to_hole (min 0.45mm)))
+
+# Inner layers: component holes need 0.3 mm to other-net copper (vias stay at 0.25).
+# The hole item is A or B depending on what it is tested against, so match both.
+(rule "JLC inner-layer PTH hole to copper"
+  (layer inner)
+  (condition "((A.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.3mm) || (B.Pad_Type == 'Through-hole' && B.Hole_Size_X > 0.3mm)) && A.Net != B.Net")
+  (constraint physical_hole_clearance (min 0.3mm)))
+
+(rule "JLC PTH annular ring"
+  (condition "A.Type == 'Pad' && (A.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.3mm)")
+  (constraint annular_width (min 0.15mm) (opt 0.2mm)))
+
+(rule "JLC via-class PTH annular ring"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X <= 0.3mm")
+  (constraint annular_width (min 0.1mm)))
+
+(rule "JLC NPTH min hole"
+  (condition "A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_size (min 0.5mm)))
+
+# ---- ESD straight-through routing (TPD4E05U06DQA, TI SLVSBO7 Table 4-2) ----
+# NC pads 10, 9, 7, 6 are "not connected; used for optional straight-through routing" and sit
+# in line with D1+ (1), D1- (2), D2+ (4), D2- (5). The schematic leaves them as no-connects, so
+# each is its own unconnected-(...) net and a track crossing it would be reported as a short.
+# These rules exempt exactly the intended signal over exactly its own NC pad; any other net
+# touching an NC pad is still an error. Keep them last: KiCad takes the last matching clearance
+# rule. Drop them if the schematic ever ties the NC pins to the signals (TI's intended use).
+(rule "ESD U8211 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8211-NC-Pad10)' && A.NetName == '/USB-C host port/J3_TX1_P') || (B.NetName == 'unconnected-(U8211-NC-Pad9)' && A.NetName == '/USB-C host port/J3_TX1_N') || (B.NetName == 'unconnected-(U8211-NC-Pad7)' && A.NetName == '/USB-C host port/J3_RX1_P') || (B.NetName == 'unconnected-(U8211-NC-Pad6)' && A.NetName == '/USB-C host port/J3_RX1_N'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8212 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8212-NC-Pad10)' && A.NetName == '/USB-C host port/J3_TX2_P') || (B.NetName == 'unconnected-(U8212-NC-Pad9)' && A.NetName == '/USB-C host port/J3_TX2_N') || (B.NetName == 'unconnected-(U8212-NC-Pad7)' && A.NetName == '/USB-C host port/J3_RX2_P') || (B.NetName == 'unconnected-(U8212-NC-Pad6)' && A.NetName == '/USB-C host port/J3_RX2_N'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8221 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8221-NC-Pad10)' && A.NetName == 'J4_TX1_P') || (B.NetName == 'unconnected-(U8221-NC-Pad9)' && A.NetName == 'J4_TX1_N') || (B.NetName == 'unconnected-(U8221-NC-Pad7)' && A.NetName == 'J4_RX1_P') || (B.NetName == 'unconnected-(U8221-NC-Pad6)' && A.NetName == 'J4_RX1_N'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8222 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8222-NC-Pad10)' && A.NetName == 'J4_TX2_P') || (B.NetName == 'unconnected-(U8222-NC-Pad9)' && A.NetName == 'J4_TX2_N') || (B.NetName == 'unconnected-(U8222-NC-Pad7)' && A.NetName == 'J4_RX2_P') || (B.NetName == 'unconnected-(U8222-NC-Pad6)' && A.NetName == 'J4_RX2_N'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8100 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8100-NC-Pad10)' && A.NetName == 'USB_SERVICE_UP_P') || (B.NetName == 'unconnected-(U8100-NC-Pad9)' && A.NetName == 'USB_SERVICE_UP_N') || (B.NetName == 'unconnected-(U8100-NC-Pad7)' && A.NetName == '/USB-C service port/J2_CC1') || (B.NetName == 'unconnected-(U8100-NC-Pad6)' && A.NetName == '/USB-C service port/J2_CC2'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8113 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8113-NC-Pad10)' && A.NetName == 'J3_USB2_D_P') || (B.NetName == 'unconnected-(U8113-NC-Pad9)' && A.NetName == 'J3_USB2_D_N') || (B.NetName == 'unconnected-(U8113-NC-Pad7)' && A.NetName == 'J3_CC1') || (B.NetName == 'unconnected-(U8113-NC-Pad6)' && A.NetName == 'J3_CC2'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+(rule "ESD U8123 straight-through NC pads"
+  (severity ignore)
+  (condition "B.Type == 'Pad' && ((B.NetName == 'unconnected-(U8123-NC-Pad10)' && A.NetName == 'CM5_USB2_D1_P') || (B.NetName == 'unconnected-(U8123-NC-Pad9)' && A.NetName == 'CM5_USB2_D1_N') || (B.NetName == 'unconnected-(U8123-NC-Pad7)' && A.NetName == 'J4_CC1') || (B.NetName == 'unconnected-(U8123-NC-Pad6)' && A.NetName == 'J4_CC2'))")
+  (constraint clearance)
+  (constraint hole_clearance))
+
+
+# --- Worklist marker (2026-10-03 evening): a via whose hole sits inside an SMD pad of its own net.
+# Via-in-pad is a temporary escape; each hit is a to-do row (Inspect -> DRC jumps to it). Remove the rule when the list is empty.
+(rule "via_in_pad_todo"
+  (condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && A.Net == B.Net")
+  (constraint physical_hole_clearance (min 0.01mm))
+  (severity warning))
+
+# --- Local exception (Matt, 2026-10-04): J12000 pin 22 (+3V3_MAIN, webcam/ALS FPC) is boxed by its own GND tab and the 0.4 mm-pitch
+# neighbours; a via in the pad needs 0.1 mm copper and hole clearance to the J12000 pads around it. Applies only between +3V3_MAIN items and J12000.
+(rule "J12000.22 +3V3_MAIN pad via exception"
+  (condition "(A.NetName == '+3V3_MAIN' && B.Reference == 'J12000') || (B.NetName == '+3V3_MAIN' && A.Reference == 'J12000')")
+  (constraint clearance (min 0.1mm))
+  (constraint hole_clearance (min 0.1mm))
+  (constraint physical_hole_clearance (min 0.1mm)))

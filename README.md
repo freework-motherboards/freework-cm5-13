@@ -24,6 +24,16 @@ It boots Debian from an NVMe drive inside the laptop, and you can SSH into it. T
 
 Measurements and reworks are in [docs/bringup.md](docs/bringup.md).
 
+## The design
+
+![Both sides of the mainboard](docs/img/board.jpg)
+
+- [Mainboard schematic](hardware/mainboard/schematic.pdf) (PDF, 52 pages)
+- [CM5 bridge schematic](hardware/bridge/schematic.pdf) (PDF, 4 pages). This small board holds the CM5 above the mainboard.
+- [KiCad files, and how to open them](hardware/README.md)
+
+Firmware and gerbers aren't here yet.
+
 ## Two controllers
 
 ![Block diagram](docs/img/block-diagram.svg)
@@ -57,6 +67,6 @@ It hasn't been hands-off so far. People still found and fixed the assembly fault
 
 ## Licence
 
-Hardware and docs are [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt). Code is [MIT](LICENSES/MIT.txt). Both are permissive: build it, change it, sell it. Just keep the notices.
+Hardware and docs are [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt). Code is [MIT](LICENSES/MIT.txt). Both are permissive: build it, change it, sell it. Just keep the notices. Some symbols, footprints and pinouts came from others and are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Not affiliated with Framework or Raspberry Pi.

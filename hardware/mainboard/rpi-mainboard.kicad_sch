@@ -1,0 +1,3448 @@
+(kicad_sch
+	(version 20260830)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "2c7dca27-cd9e-439a-b194-b62762883459")
+	(paper "A4")
+	(title_block
+		(title "Framework 13 mainboard for the CM5")
+		(date "2026-10-20")
+		(rev "Y45")
+		(company "Freework")
+	)
+	(lib_symbols)
+	(sheet
+		(at 177.292 100.33)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "dfa0217b-872f-5af0-9303-18b3c9d97255")
+		(property "Sheetname" "System overview"
+			(at 179.197 101.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "overview.kicad_sch"
+			(at 177.292 106.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 221.812 103.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2447c26c-0f0c-546f-891d-67c20d05f1d9")
+	)
+	(rectangle
+		(start 17.78 17.78)
+		(end 68.58 90.17)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ed2c897c-8498-566f-9f5a-c8828401594a")
+	)
+	(text "Charging and battery"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5dece60-d4f7-5e6a-95cc-a2df3a5d1bc6")
+	)
+	(sheet
+		(at 20.32 25.4)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2dd73f0b-e2c9-5737-a8c4-cc780bdf290d")
+		(property "Sheetname" "USB-C charge port"
+			(at 22.225 26.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "pd_input.kicad_sch"
+			(at 20.32 31.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 64.84 28.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "65162fa7-5def-5b01-8a91-740a3d7e7000")
+	)
+	(sheet
+		(at 20.32 32.512)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9cd76e44-fd75-53cf-941e-a131c4aefb3b")
+		(property "Sheetname" "USB PD controller"
+			(at 22.225 33.912 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "pd_controller.kicad_sch"
+			(at 20.32 38.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 64.84 35.512 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c6c7c3f7-37c8-5bcd-a695-6372d63d90de")
+	)
+	(sheet
+		(at 20.32 39.624)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "54885f33-ac40-5b9b-ace2-254fcc1e2d22")
+		(property "Sheetname" "Charger power stage"
+			(at 22.225 41.024 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "charger_stage.kicad_sch"
+			(at 20.32 45.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 64.84 42.624 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "2e17ca3f-150c-591c-85ef-cf2214356ee2")
+	)
+	(sheet
+		(at 20.32 46.736)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "574878c6-bfb2-59da-9c7e-414c72bba63a")
+		(property "Sheetname" "Charger controller"
+			(at 22.225 48.136 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "charger_control.kicad_sch"
+			(at 20.32 52.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 64.84 49.736 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8475b41-8da2-581c-96ae-e873dc0efa5c")
+	)
+	(sheet
+		(at 20.32 53.848)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "27f57fc7-ae96-5fbc-a6c4-34864eec6eb3")
+		(property "Sheetname" "Battery and bypass"
+			(at 22.225 55.248 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "charger_battery.kicad_sch"
+			(at 20.32 60.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 64.84 56.848 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3faf97c-1ab4-5018-8e04-283d33be0433")
+	)
+	(rectangle
+		(start 70.104 17.78)
+		(end 120.904 90.17)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0cdb4166-ee89-50fc-98c0-0f0fd46bfaf1")
+	)
+	(text "Main supplies"
+		(exclude_from_sim no)
+		(at 72.644 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "97b4d9cb-68a3-5ef3-9605-f83bd8eff942")
+	)
+	(sheet
+		(at 72.644 25.4)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "236c1fd5-2579-5ded-b18b-be8851554f3f")
+		(property "Sheetname" "Always-on 3.3 V"
+			(at 74.549 26.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "aon_supply.kicad_sch"
+			(at 72.644 31.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 117.164 28.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "bd0490f5-7920-5ece-8893-afaa8947c29d")
+	)
+	(sheet
+		(at 72.644 32.512)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "22ebad97-8924-55e9-9285-335946ee0db4")
+		(property "Sheetname" "Main 5 V"
+			(at 74.549 33.912 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "power_5v.kicad_sch"
+			(at 72.644 38.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 117.164 35.512 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "20feda2e-3f16-51ea-9db5-638122b73998")
+	)
+	(sheet
+		(at 72.644 39.624)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d21bffc6-a0f1-5467-a796-7b807c60d7cc")
+		(property "Sheetname" "Main 3.3 V"
+			(at 74.549 41.024 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "power_3v3.kicad_sch"
+			(at 72.644 45.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "10")
+				)
+			)
+		)
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 117.164 42.624 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e85b4f8a-c88f-52ba-96ff-8eddb5c6a9de")
+	)
+	(sheet
+		(at 72.644 46.736)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "973a1c60-d2de-5aed-be2d-3e0d38cff4d9")
+		(property "Sheetname" "Rails check, CM5 start"
+			(at 74.549 48.136 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "power_sequence.kicad_sch"
+			(at 72.644 52.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "11")
+				)
+			)
+		)
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 117.164 49.736 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "37b8fbdf-73f8-58ac-8118-23517527255a")
+	)
+	(rectangle
+		(start 122.428 17.78)
+		(end 173.228 90.17)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9f67ddd1-c40f-50dc-841b-cf60192fb79e")
+	)
+	(text "CM5 and SSD"
+		(exclude_from_sim no)
+		(at 124.968 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ff5294d-f1e0-5dbb-ba33-e506723ceba1")
+	)
+	(sheet
+		(at 124.968 25.4)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9bf81c1d-ae17-524d-9768-4c35163e7dc9")
+		(property "Sheetname" "CM5 audio, HDMI, 5 V"
+			(at 126.873 26.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "cm5_audio_hdmi.kicad_sch"
+			(at 124.968 31.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "12")
+				)
+			)
+		)
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 169.488 28.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "bad10e91-71bc-5ed2-860d-8abeb81ad1bd")
+	)
+	(sheet
+		(at 124.968 32.512)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "54c5f683-0dba-5daa-9027-260cd631eba9")
+		(property "Sheetname" "CM5 USB, PCIe, control"
+			(at 126.873 33.912 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "cm5_usb_pcie.kicad_sch"
+			(at 124.968 38.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "13")
+				)
+			)
+		)
+	)
+	(text "13"
+		(exclude_from_sim no)
+		(at 169.488 35.512 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "50d4cd15-58b7-5479-9981-6d6d01c2c26a")
+	)
+	(sheet
+		(at 124.968 39.624)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "981678e6-fadd-56b3-bffc-3bdd43ae6ecd")
+		(property "Sheetname" "SSD power"
+			(at 126.873 41.024 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "nvme_power.kicad_sch"
+			(at 124.968 45.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "14")
+				)
+			)
+		)
+	)
+	(text "14"
+		(exclude_from_sim no)
+		(at 169.488 42.624 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e8992b1-8744-5893-9d7e-c0a4c4fc4527")
+	)
+	(sheet
+		(at 124.968 46.736)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ae34467d-2467-53bb-9658-d9edc25e6cf0")
+		(property "Sheetname" "SSD socket"
+			(at 126.873 48.136 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "nvme_socket.kicad_sch"
+			(at 124.968 52.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "15")
+				)
+			)
+		)
+	)
+	(text "15"
+		(exclude_from_sim no)
+		(at 169.488 49.736 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7ec2f29f-d989-5382-9892-8cc2227a9c2b")
+	)
+	(sheet
+		(at 124.968 53.848)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cd568040-25ce-504a-9723-e67a6553c340")
+		(property "Sheetname" "SSD reset and wake"
+			(at 126.873 55.248 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "nvme_sideband.kicad_sch"
+			(at 124.968 60.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "16")
+				)
+			)
+		)
+	)
+	(text "16"
+		(exclude_from_sim no)
+		(at 169.488 56.848 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ace0d9a-ac49-555f-9336-b45def067bbe")
+	)
+	(rectangle
+		(start 174.752 17.78)
+		(end 225.552 90.17)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "914d8755-94a1-51bb-813e-c79ed49023fb")
+	)
+	(text "USB"
+		(exclude_from_sim no)
+		(at 177.292 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7817536a-4874-55aa-ab55-5758b2738bf6")
+	)
+	(sheet
+		(at 177.292 25.4)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f3359eee-8b87-5312-9706-224f8d91b27f")
+		(property "Sheetname" "USB 3 hub"
+			(at 179.197 26.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "usb_hub.kicad_sch"
+			(at 177.292 31.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "17")
+				)
+			)
+		)
+	)
+	(text "17"
+		(exclude_from_sim no)
+		(at 221.812 28.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c90dae02-3a48-5f9b-81d2-055b0cddefd8")
+	)
+	(sheet
+		(at 177.292 32.512)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7311a1e6-4b0d-5fa7-b98f-443394fb87ca")
+		(property "Sheetname" "Hub supply and reset"
+			(at 179.197 33.912 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "usb_hub_power.kicad_sch"
+			(at 177.292 38.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "18")
+				)
+			)
+		)
+	)
+	(text "18"
+		(exclude_from_sim no)
+		(at 221.812 35.512 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8afabae3-cc95-5a7d-9200-40c7c1199746")
+	)
+	(sheet
+		(at 177.292 39.624)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c1056704-7507-5cdb-958e-dc3e1ae7b41c")
+		(property "Sheetname" "USB-C host port"
+			(at 179.197 41.024 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "usb_port.kicad_sch"
+			(at 177.292 45.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "19")
+				)
+			)
+		)
+	)
+	(text "19"
+		(exclude_from_sim no)
+		(at 221.812 42.624 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "39be9832-d963-5891-99d1-6b3d9e5397ee")
+	)
+	(sheet
+		(at 177.292 46.736)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "89bbdd97-a70f-5eb3-9126-e93d9d29a33c")
+		(property "Sheetname" "Port power, permission"
+			(at 179.197 48.136 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "usb_port_power.kicad_sch"
+			(at 177.292 52.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "20")
+				)
+			)
+		)
+	)
+	(text "20"
+		(exclude_from_sim no)
+		(at 221.812 49.736 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ab4679a1-ff8d-511f-8b44-3626da8750a1")
+	)
+	(sheet
+		(at 177.292 53.848)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e788abfb-b172-5e47-afc5-6b260a2ba0d0")
+		(property "Sheetname" "USB-C service port"
+			(at 179.197 55.248 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "usb_service_port.kicad_sch"
+			(at 177.292 60.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "21")
+				)
+			)
+		)
+	)
+	(text "21"
+		(exclude_from_sim no)
+		(at 221.812 56.848 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6efb574-5db5-5547-ab6d-f5c78d4159eb")
+	)
+	(rectangle
+		(start 227.076 17.78)
+		(end 277.876 90.17)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "56c0e6a8-b0d8-5245-a3bc-ec799411a207")
+	)
+	(text "Display"
+		(exclude_from_sim no)
+		(at 229.616 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "74bb6d54-e7da-5ca4-af7d-78f0036e79e3")
+	)
+	(sheet
+		(at 229.616 25.4)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "63429553-1be6-5318-b295-66c2b76b09a1")
+		(property "Sheetname" "HDMI input"
+			(at 231.521 26.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_hdmi_input.kicad_sch"
+			(at 229.616 31.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "22")
+				)
+			)
+		)
+	)
+	(text "22"
+		(exclude_from_sim no)
+		(at 274.136 28.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "561c3c55-044f-5de7-a6ac-2b2d56bb538e")
+	)
+	(sheet
+		(at 229.616 32.512)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "57d477b8-c393-5d0e-8a68-f3f2dcdcf46b")
+		(property "Sheetname" "HDMI to eDP bridge"
+			(at 231.521 33.912 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_bridge.kicad_sch"
+			(at 229.616 38.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "23")
+				)
+			)
+		)
+	)
+	(text "23"
+		(exclude_from_sim no)
+		(at 274.136 35.512 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "60081e45-189c-50b2-89d9-f6607a4a5b38")
+	)
+	(sheet
+		(at 229.616 39.624)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "366e6cb7-5748-5f55-a073-6ba45fd58843")
+		(property "Sheetname" "Bridge supplies"
+			(at 231.521 41.024 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_bridge_power.kicad_sch"
+			(at 229.616 45.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "24")
+				)
+			)
+		)
+	)
+	(text "24"
+		(exclude_from_sim no)
+		(at 274.136 42.624 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "424d5b83-8b14-5b16-b358-eef547c228a6")
+	)
+	(sheet
+		(at 229.616 46.736)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "13b32030-fba8-5813-9f31-3fe3d4af1af9")
+		(property "Sheetname" "Bridge filters"
+			(at 231.521 48.136 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_bridge_filters.kicad_sch"
+			(at 229.616 52.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "25")
+				)
+			)
+		)
+	)
+	(text "25"
+		(exclude_from_sim no)
+		(at 274.136 49.736 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7336f7ba-cbb4-574d-b121-b17784fd318e")
+	)
+	(sheet
+		(at 229.616 53.848)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7d1578ce-8111-5c99-a40a-8927a61cac8b")
+		(property "Sheetname" "Panel connector"
+			(at 231.521 55.248 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_panel_connector.kicad_sch"
+			(at 229.616 60.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "26")
+				)
+			)
+		)
+	)
+	(text "26"
+		(exclude_from_sim no)
+		(at 274.136 56.848 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "65a7614b-6498-5439-b29a-bd461d213d06")
+	)
+	(sheet
+		(at 229.616 60.96)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f70ba1fa-cce0-5de5-8496-1394f6c80783")
+		(property "Sheetname" "Panel 3.3 V"
+			(at 231.521 62.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_panel_power.kicad_sch"
+			(at 229.616 67.148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "27")
+				)
+			)
+		)
+	)
+	(text "27"
+		(exclude_from_sim no)
+		(at 274.136 63.96 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "dd9814a6-9efb-563d-9eb1-1ed05836b506")
+	)
+	(sheet
+		(at 229.616 68.072)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "22ede3d1-76d2-5f6b-9ea9-0ebd016f5582")
+		(property "Sheetname" "Backlight supply"
+			(at 231.521 69.472 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_backlight.kicad_sch"
+			(at 229.616 74.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "28")
+				)
+			)
+		)
+	)
+	(text "28"
+		(exclude_from_sim no)
+		(at 274.136 71.072 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d94e330f-345b-59a6-b979-63e0cb7d146b")
+	)
+	(sheet
+		(at 229.616 75.184)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "31f91c19-646e-50fa-9b66-d57f65c11cce")
+		(property "Sheetname" "Request buffers"
+			(at 231.521 76.584 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_requests.kicad_sch"
+			(at 229.616 81.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "29")
+				)
+			)
+		)
+	)
+	(text "29"
+		(exclude_from_sim no)
+		(at 274.136 78.184 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1afba21d-afaf-58ed-827b-d159c9dc0531")
+	)
+	(sheet
+		(at 229.616 82.296)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c3a7996a-8232-55c4-9f88-7d8b2b62df22")
+		(property "Sheetname" "Sequencing"
+			(at 231.521 83.696 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "display_sequencing.kicad_sch"
+			(at 229.616 88.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "30")
+				)
+			)
+		)
+	)
+	(text "30"
+		(exclude_from_sim no)
+		(at 274.136 85.296 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6c10b04-3c66-52b6-ad0d-1ba80bdd1d69")
+	)
+	(rectangle
+		(start 17.78 92.71)
+		(end 68.58 166.37)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "904fa08c-9883-56a7-a7b0-236632e95ba0")
+	)
+	(text "Embedded controller"
+		(exclude_from_sim no)
+		(at 20.32 97.79 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2426b4cc-a191-574b-a326-119099d91a5d")
+	)
+	(sheet
+		(at 20.32 100.33)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "608fb542-8c69-5735-b1c0-7bc1adfaf156")
+		(property "Sheetname" "EC microcontroller"
+			(at 22.225 101.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_mcu.kicad_sch"
+			(at 20.32 106.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "31")
+				)
+			)
+		)
+	)
+	(text "31"
+		(exclude_from_sim no)
+		(at 64.84 103.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f0aa3aa7-252d-5431-ab07-5853919cff7f")
+	)
+	(sheet
+		(at 20.32 107.442)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4afca0ed-755e-5266-a5c4-a1a82e5e3a05")
+		(property "Sheetname" "Flash, crystal, USB"
+			(at 22.225 108.842 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_mcu_support.kicad_sch"
+			(at 20.32 113.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "32")
+				)
+			)
+		)
+	)
+	(text "32"
+		(exclude_from_sim no)
+		(at 64.84 110.442 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c2d965ed-5651-58f8-b363-40a3d8f55bd8")
+	)
+	(sheet
+		(at 20.32 114.554)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c4335f26-7869-5a1c-9ead-6e7497e9e587")
+		(property "Sheetname" "EC reset"
+			(at 22.225 115.954 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_reset.kicad_sch"
+			(at 20.32 120.742 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "33")
+				)
+			)
+		)
+	)
+	(text "33"
+		(exclude_from_sim no)
+		(at 64.84 117.554 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c6b42395-a5c1-5150-8c85-2cd9bd00573e")
+	)
+	(sheet
+		(at 20.32 121.666)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0299f80e-0d6a-5930-98fa-9b75f26b307f")
+		(property "Sheetname" "I/O expander, I2C mux"
+			(at 22.225 123.066 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_expander.kicad_sch"
+			(at 20.32 127.854 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "34")
+				)
+			)
+		)
+	)
+	(text "34"
+		(exclude_from_sim no)
+		(at 64.84 124.666 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6cfec562-7976-53f3-8eec-2170c6346952")
+	)
+	(sheet
+		(at 20.32 128.778)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1d5d9c47-3205-5ca9-a77b-238c4ede8968")
+		(property "Sheetname" "Debug connectors"
+			(at 22.225 130.178 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_debug.kicad_sch"
+			(at 20.32 134.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "35")
+				)
+			)
+		)
+	)
+	(text "35"
+		(exclude_from_sim no)
+		(at 64.84 131.778 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3f7115b3-c9b4-5a93-8b4b-c28f67f1f681")
+	)
+	(sheet
+		(at 20.32 135.89)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b9196f4-5c02-550a-bf19-52e369e1053b")
+		(property "Sheetname" "UART to the CM5"
+			(at 22.225 137.29 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "ec_uart.kicad_sch"
+			(at 20.32 142.078 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "36")
+				)
+			)
+		)
+	)
+	(text "36"
+		(exclude_from_sim no)
+		(at 64.84 138.89 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a466a74c-8c19-50e7-842b-75be2a11b226")
+	)
+	(rectangle
+		(start 70.104 92.71)
+		(end 120.904 166.37)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fc80d5bf-7546-5edc-bcd1-197ae943c0fa")
+	)
+	(text "Keyboard and panel"
+		(exclude_from_sim no)
+		(at 72.644 97.79 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ad8f00a-3b15-5b56-a614-020b82508bd2")
+	)
+	(sheet
+		(at 72.644 100.33)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4c589d9d-a29d-5e4d-beb2-f99413ed4624")
+		(property "Sheetname" "Input cover connector"
+			(at 74.549 101.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "keyboard_connector.kicad_sch"
+			(at 72.644 106.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "37")
+				)
+			)
+		)
+	)
+	(text "37"
+		(exclude_from_sim no)
+		(at 117.164 103.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a291e7e8-7edc-5677-bcd0-7edebc26a6af")
+	)
+	(sheet
+		(at 72.644 107.442)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ec634468-41b7-5262-b697-aae28de328b0")
+		(property "Sheetname" "Key scan, touchpad"
+			(at 74.549 108.842 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "keyboard_scan.kicad_sch"
+			(at 72.644 113.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "38")
+				)
+			)
+		)
+	)
+	(text "38"
+		(exclude_from_sim no)
+		(at 117.164 110.442 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee56f163-27dc-5056-a7fb-5941b6358454")
+	)
+	(sheet
+		(at 72.644 114.554)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7670a33e-d8fa-5cf2-900e-30dc2f67930a")
+		(property "Sheetname" "Lid, LEDs, power button"
+			(at 74.549 115.954 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "panel_controls.kicad_sch"
+			(at 72.644 120.742 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "39")
+				)
+			)
+		)
+	)
+	(text "39"
+		(exclude_from_sim no)
+		(at 117.164 117.554 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3ce7dbf-ae9d-5bd4-bdac-a89e99486da0")
+	)
+	(rectangle
+		(start 122.428 92.71)
+		(end 173.228 166.37)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "70223fed-1458-5a17-a793-dc1bd3c1a63b")
+	)
+	(text "Audio and webcam"
+		(exclude_from_sim no)
+		(at 124.968 97.79 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a22ab5a3-3b8e-5320-b4b0-becbaaf9137b")
+	)
+	(sheet
+		(at 124.968 100.33)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2")
+		(property "Sheetname" "Speaker amplifiers"
+			(at 126.873 101.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "audio_amps.kicad_sch"
+			(at 124.968 106.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "40")
+				)
+			)
+		)
+	)
+	(text "40"
+		(exclude_from_sim no)
+		(at 169.488 103.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a2df639-7c01-5119-b0cc-13db0c7ba55b")
+	)
+	(sheet
+		(at 124.968 107.442)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bfb4ce0e-0f9b-5c0e-a3f6-a96e3e2e526c")
+		(property "Sheetname" "Webcam connector"
+			(at 126.873 108.842 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "webcam_connector.kicad_sch"
+			(at 124.968 113.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "41")
+				)
+			)
+		)
+	)
+	(text "41"
+		(exclude_from_sim no)
+		(at 169.488 110.442 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "83ac41ce-36fd-5507-bcf3-34f7bd9a9154")
+	)
+	(sheet
+		(at 124.968 114.554)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "013cb67c-e7eb-54de-9569-7734c6ca611e")
+		(property "Sheetname" "Webcam level shifters"
+			(at 126.873 115.954 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "webcam_io.kicad_sch"
+			(at 124.968 120.742 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "42")
+				)
+			)
+		)
+	)
+	(text "42"
+		(exclude_from_sim no)
+		(at 169.488 117.554 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "49a93439-a163-588e-8d73-ab9fa7433ab6")
+	)
+	(rectangle
+		(start 227.076 92.71)
+		(end 277.876 166.37)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0080155a-fa20-5bcb-9f51-49c94de47196")
+	)
+	(text "Service controller"
+		(exclude_from_sim no)
+		(at 229.616 97.79 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae867b42-4bc3-54c2-a6e7-85d477b58e27")
+	)
+	(sheet
+		(at 229.616 100.33)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "633f0a27-76e8-5039-8552-b54a2a07198d")
+		(property "Sheetname" "Service supplies"
+			(at 231.521 101.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_power.kicad_sch"
+			(at 229.616 106.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "43")
+				)
+			)
+		)
+	)
+	(text "43"
+		(exclude_from_sim no)
+		(at 274.136 103.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "29ed45f1-bb34-5500-9c82-05e13fdb9467")
+	)
+	(sheet
+		(at 229.616 107.442)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6de8314a-006d-5872-8d0e-edae8835c48d")
+		(property "Sheetname" "Service USB hub"
+			(at 231.521 108.842 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_hub.kicad_sch"
+			(at 229.616 113.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "44")
+				)
+			)
+		)
+	)
+	(text "44"
+		(exclude_from_sim no)
+		(at 274.136 110.442 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e447482e-a031-581f-93bf-302f83b063eb")
+	)
+	(sheet
+		(at 229.616 114.554)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e")
+		(property "Sheetname" "Service MCU"
+			(at 231.521 115.954 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_mcu.kicad_sch"
+			(at 229.616 120.742 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "45")
+				)
+			)
+		)
+	)
+	(text "45"
+		(exclude_from_sim no)
+		(at 274.136 117.554 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5898aaef-e6bb-5f16-99aa-e47fe958d578")
+	)
+	(sheet
+		(at 229.616 121.666)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "dae9787d-c48f-5fbc-8df3-a14687ac2926")
+		(property "Sheetname" "Flash, reset, SWD"
+			(at 231.521 123.066 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_mcu_support.kicad_sch"
+			(at 229.616 127.854 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "46")
+				)
+			)
+		)
+	)
+	(text "46"
+		(exclude_from_sim no)
+		(at 274.136 124.666 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e65ac1a-1e91-55c0-944e-933c30699585")
+	)
+	(sheet
+		(at 229.616 128.778)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "848546b6-ef20-5c56-9cf9-56746b425608")
+		(property "Sheetname" "EC UART and SWD access"
+			(at 231.521 130.178 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_debug.kicad_sch"
+			(at 229.616 134.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "47")
+				)
+			)
+		)
+	)
+	(text "47"
+		(exclude_from_sim no)
+		(at 274.136 131.778 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c8ca0aac-28d7-50a7-b6cb-7c8c442ddc29")
+	)
+	(sheet
+		(at 229.616 135.89)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7763ae65-45e5-571c-a3f8-f4b90b388c89")
+		(property "Sheetname" "EC bus isolators"
+			(at 231.521 137.29 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_buses.kicad_sch"
+			(at 229.616 142.078 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "48")
+				)
+			)
+		)
+	)
+	(text "48"
+		(exclude_from_sim no)
+		(at 274.136 138.89 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8bfd8b75-9c79-5edb-a9e0-ce0cf2aa0d00")
+	)
+	(sheet
+		(at 229.616 143.002)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "133e5256-757a-5fe2-9ee8-c45fa9e1dee4")
+		(property "Sheetname" "Recovery outputs"
+			(at 231.521 144.402 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_control.kicad_sch"
+			(at 229.616 149.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "49")
+				)
+			)
+		)
+	)
+	(text "49"
+		(exclude_from_sim no)
+		(at 274.136 146.002 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1814207-600c-51ce-914c-d5a33ec5819e")
+	)
+	(sheet
+		(at 229.616 150.114)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9f523f7d-14a4-5185-839a-579243538ff4")
+		(property "Sheetname" "Power monitors"
+			(at 231.521 151.514 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_monitor.kicad_sch"
+			(at 229.616 156.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "50")
+				)
+			)
+		)
+	)
+	(text "50"
+		(exclude_from_sim no)
+		(at 274.136 153.114 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a47ed60b-70aa-510e-9273-e69026aa3256")
+	)
+	(sheet
+		(at 229.616 157.226)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4a3637c4-cd6c-5a1e-8325-a77f69ace9b0")
+		(property "Sheetname" "Start-up timing"
+			(at 231.521 158.626 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "svc_timing.kicad_sch"
+			(at 229.616 163.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "51")
+				)
+			)
+		)
+	)
+	(text "51"
+		(exclude_from_sim no)
+		(at 274.136 160.226 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d260a2a1-8655-5a08-9ba1-5ae026be7e09")
+	)
+	(rectangle
+		(start 174.752 92.71)
+		(end 225.552 166.37)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b07b8db-f010-5c0c-bbd4-8a19bfaf34d3")
+	)
+	(text "Reading this schematic"
+		(exclude_from_sim no)
+		(at 177.292 97.79 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3f84e95-6dfb-5db3-960e-8c42743bc9c6")
+	)
+	(text "One circuit per page."
+		(exclude_from_sim no)
+		(at 177.292 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "356b7f6f-b6c7-5b6e-9dc6-9c4207c4c512")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 177.292 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e7bf73a-0404-5d6c-92a6-ac8bbf157ec7")
+	)
+	(text "A net that goes to another page"
+		(exclude_from_sim no)
+		(at 177.292 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68ad9b40-515a-5eb4-b1ab-04204f0ac259")
+	)
+	(text "has a boxed label; the same name"
+		(exclude_from_sim no)
+		(at 177.292 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcf625fa-ba20-599e-9d51-20275af77d0e")
+	)
+	(text "on another page is the same net."
+		(exclude_from_sim no)
+		(at 177.292 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82943f83-e92f-5e7c-afbe-1dad5df9fc03")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 177.292 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "02d752ae-9c60-50f8-8da7-a8b8c494ae27")
+	)
+	(text "An arrow is a supply rail."
+		(exclude_from_sim no)
+		(at 177.292 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3bc55a43-2786-5b83-b50a-d9190df6bfba")
+	)
+	(text "A cross means not fitted."
+		(exclude_from_sim no)
+		(at 177.292 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "491787e3-f317-52d5-b4df-27168b24275e")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 177.292 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eac1732c-edb5-5251-a479-8a340268c7c3")
+	)
+	(text "Reference numbers show the block:"
+		(exclude_from_sim no)
+		(at 177.292 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f57a79a1-a527-5fa8-906b-78ba5393e5f9")
+	)
+	(text "2xxx USB PD, 3xxx charger,"
+		(exclude_from_sim no)
+		(at 177.292 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5b4e10f-5e69-5c50-8d7d-0d7d89f7068a")
+	)
+	(text "4xxx main supplies, 5xxx always-on,"
+		(exclude_from_sim no)
+		(at 177.292 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59ac7c74-8c72-5526-b234-38e925327006")
+	)
+	(text "6xxx keyboard, 8xxx USB,"
+		(exclude_from_sim no)
+		(at 177.292 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df146271-6771-5a7d-b90c-4c0037a3b0fe")
+	)
+	(text "9xxx display, 10xxx speakers,"
+		(exclude_from_sim no)
+		(at 177.292 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e37475e-ac93-5c87-87e7-0e15fa49d07b")
+	)
+	(text "11xxx panel, 12xxx webcam,"
+		(exclude_from_sim no)
+		(at 177.292 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33b7a91a-1419-5e04-bdbb-a4c55a30b89b")
+	)
+	(text "13xxx EC, 14xxx CM5, 16xxx SSD,"
+		(exclude_from_sim no)
+		(at 177.292 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdd7587c-2c9d-50b0-afea-b7319a8559c4")
+	)
+	(text "17xxx service."
+		(exclude_from_sim no)
+		(at 177.292 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f375f17-5783-5265-be5b-7693f163bbf7")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 177.292 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6560f3df-6939-553a-ab29-bd9c816b8acd")
+	)
+	(text "The board plugs into a separate"
+		(exclude_from_sim no)
+		(at 177.292 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ffe1a7f-0551-5f6f-a406-54fd6fb3cc16")
+	)
+	(text "CM5 bridge board: see that project."
+		(exclude_from_sim no)
+		(at 177.292 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "645ee350-ea03-5fb1-aef8-928182d96928")
+	)
+	(sheet
+		(at 72.644 53.848)
+		(size 45.72 5.588)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a70c6216-016d-5c6a-8b66-4d665673cf86")
+		(property "Sheetname" "Power flags for the checks"
+			(at 74.549 55.248 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "power_flags.kicad_sch"
+			(at 72.644 60.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rpi-mainboard"
+				(path "/2c7dca27-cd9e-439a-b194-b62762883459"
+					(page "52")
+				)
+			)
+		)
+	)
+	(text "52"
+		(exclude_from_sim no)
+		(at 117.164 56.848 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e00788ed-f452-527a-8a6a-bea50dfc0712")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

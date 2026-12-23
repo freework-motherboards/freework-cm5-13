@@ -1,0 +1,2908 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "bom_export_filename": "${PROJECTNAME}.csv",
+      "bom_fmt_presets": [],
+      "bom_fmt_settings": {
+        "field_delimiter": ",",
+        "include_byte_order_mark": false,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "name": "CSV",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "string_delimiter": "\""
+      },
+      "bom_presets": [],
+      "bom_settings": {
+        "exclude_dnp": false,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Reference",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Value",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "DNP",
+            "name": "${DNP}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Exclude from BOM",
+            "name": "${EXCLUDE_FROM_BOM}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Exclude from Board",
+            "name": "${EXCLUDE_FROM_BOARD}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Exclude from Simulation",
+            "name": "${EXCLUDE_FROM_SIM}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Exclude from Position Files",
+            "name": "${EXCLUDE_FROM_POS_FILES}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Footprint",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Datasheet",
+            "name": "Datasheet",
+            "show": true
+          }
+        ],
+        "filter_scope": "reference",
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": true,
+        "name": "Default Editing",
+        "sort_asc": true,
+        "sort_field": "Reference"
+      },
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": false,
+          "text_position": 0,
+          "units_format": 1
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.762,
+          "height": 1.524,
+          "width": 1.524
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.0,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
+        }
+      },
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.13,
+          "via_gap": 0.25,
+          "width": 0.13
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.11
+        },
+        {
+          "gap": 0.167,
+          "via_gap": 0.25,
+          "width": 0.151
+        },
+        {
+          "gap": 0.186,
+          "via_gap": 0.25,
+          "width": 0.123
+        },
+        {
+          "gap": 0.145,
+          "via_gap": 0.25,
+          "width": 0.1
+        },
+        {
+          "gap": 0.3,
+          "via_gap": 0.25,
+          "width": 0.09
+        },
+        {
+          "gap": 0.13,
+          "via_gap": 0.25,
+          "width": 0.15
+        }
+      ],
+      "drc_exclusions": [],
+      "meta": {
+        "version": 3
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "assertion_failure": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_scaled_with_pads": "warning",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_near_hole": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "malformed_microvia_stack_span": "error",
+        "microvia_aspect_ratio": "error",
+        "microvia_crosses_core": "warning",
+        "microvia_drill_out_of_range": "error",
+        "microvia_stack_depth": "error",
+        "microvia_stack_not_filled": "warning",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_chain_return_path": "error",
+        "net_chain_stub_length": "error",
+        "net_chain_tuning_profiles": "error",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "warning",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "via_diameter": "error",
+        "via_stitch_overlap": "error",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.1,
+        "min_connection": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.09,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.4,
+        "solder_mask_min_width": 0.1,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [
+        0.09,
+        0.1,
+        0.11,
+        0.123,
+        0.13,
+        0.151,
+        0.16
+      ],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [],
+      "via_stack_presets": [],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mode": "",
+      "mpn": "",
+      "net_names": "",
+      "ref_des": "",
+      "sch_revision": "Rev-A",
+      "sections": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [
+      {
+        "comment": "Both pins are ground contacts on the same GND net. The library marks passive ground pads as power outputs; they are not opposing sources.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "32318013-bf96-544d-b603-76376add1950"
+            },
+            {
+              "value": "45e2527d-8ab2-52d4-a8da-973359d4c914"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "2dd73f0b-e2c9-5737-a8c4-cc780bdf290d"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "36830000",
+            "y_nm": "101600000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "2dd73f0b-e2c9-5737-a8c4-cc780bdf290d"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "VBUS_MAX is an analog strap input, not a supply pin. R2002=0ohm ties it to the internal VDDD3.3V output; the open lower leg is exactly the20V selection in CYPD3177 Table2.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "cf7f1bee-f8f8-5c87-a244-e9b74939dfb9"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "71120000",
+            "y_nm": "50800000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "VCCD is the internal1.8V regulator output. C2004=1uF provides its specified bypass; no external supply connection is required. Provider power-input typing is wrong.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "a1c73541-a46a-58e1-8eff-21eba685ebc1"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "71120000",
+            "y_nm": "55880000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U2000 Pin 25 and Y17000 Pin 4) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "713d266d-4462-5174-894d-c75cf1dc5685"
+            },
+            {
+              "value": "45e2527d-8ab2-52d4-a8da-973359d4c914"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "121920000",
+            "y_nm": "33020000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U2000 Pin 19 and U2000 Pin 22) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "508bbd34-ad20-5953-8a9e-194f0665eaa9"
+            },
+            {
+              "value": "799678f6-b349-5a5b-99ce-e18661e8660b"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "121920000",
+            "y_nm": "35560000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U2000 Pin 22 and U2000 Pin 25) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "799678f6-b349-5a5b-99ce-e18661e8660b"
+            },
+            {
+              "value": "713d266d-4462-5174-894d-c75cf1dc5685"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "121920000",
+            "y_nm": "38100000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "9cd76e44-fd75-53cf-941e-a131c4aefb3b"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "VADP is fed by the input switch Q2011, which the check cannot see through.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "6b3e8d48-179f-53d2-a0a1-b1b836bd65e0"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "54885f33-ac40-5b9b-ace2-254fcc1e2d22"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "24130000",
+            "y_nm": "40640000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "54885f33-ac40-5b9b-ace2-254fcc1e2d22"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "BYPSRC is the source-reference sense input for installed bypass MOSFETs Q3005/Q3006. It is correctly connected to their common source pins1/2/3. This analog switched reference is not expected to have a logic-output driver.",
+        "marker": {
+          "error_type": "ERCET_PIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "30406809-30d1-59fe-811a-a120bf87f6a8"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "96520000",
+            "y_nm": "83820000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "VDD is the ISL9241 internal LDO output, supplied from DCIN through the adapter/system diode OR. C3008=4.7uF bypass is present; R3004=4.7ohm feeds gate-driver VDDP. Provider power-input typing on VDD is wrong.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "e8cd35d2-17e5-5eb3-87b4-c2fcbcf93a3f"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "147320000",
+            "y_nm": "48260000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "BOOT2/BOOT1 is supplied by the internal diode from VDDP and its bootstrap capacitor to PHASE2/PHASE1. C3002/C3003 are0.47uF25V and connect to the matching phase nodes. A separate DC power-output pin on this switched net is neither required nor correct.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "cf8f2c5c-c2c3-5422-a06f-b93b69e3f03e"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "147320000",
+            "y_nm": "55880000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "BOOT2/BOOT1 is supplied by the internal diode from VDDP and its bootstrap capacitor to PHASE2/PHASE1. C3002/C3003 are0.47uF25V and connect to the matching phase nodes. A separate DC power-output pin on this switched net is neither required nor correct.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "97db9882-3058-5f24-9e13-5a762a93cd9a"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "147320000",
+            "y_nm": "58420000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "574878c6-bfb2-59da-9c7e-414c72bba63a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Fed through the OR diodes D5000 and D5001, which the check cannot see through.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "e3f0b77e-77f1-50c8-bea9-9c8918222fff"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "236c1fd5-2579-5ded-b18b-be8851554f3f"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "132080000",
+            "y_nm": "55880000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "236c1fd5-2579-5ded-b18b-be8851554f3f"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "LM5166 pin1 SW is the switching-node output of its internal buck bridge. It drives L5000.1; L5000.2 generates +3V3_EC_AON. Provider power-input typing on SW is wrong.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "ef93fe66-2c31-56e4-9112-10f9fd773282"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "236c1fd5-2579-5ded-b18b-be8851554f3f"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "172720000",
+            "y_nm": "55880000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "236c1fd5-2579-5ded-b18b-be8851554f3f"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U10002 Pin 3 and U10002 Pin 15) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "d4a30086-9227-5d43-b2b1-e91740a92d8f"
+            },
+            {
+              "value": "879353c0-43bb-5f2e-bdff-b4400bec9d0d"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "151130000",
+            "y_nm": "48260000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U10000 Pin 3 and U10000 Pin 15) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "f1be5f03-e35a-57d8-8bf5-12f2dad6f03f"
+            },
+            {
+              "value": "681decc4-ab03-55ee-ac98-dc53e044e2b1"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "151130000",
+            "y_nm": "107950000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U10002 Pin 15 and Y17000 Pin 4) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "879353c0-43bb-5f2e-bdff-b4400bec9d0d"
+            },
+            {
+              "value": "45e2527d-8ab2-52d4-a8da-973359d4c914"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "201930000",
+            "y_nm": "48260000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U10002 Pin 11 and U10002 Pin 15) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "5976bd63-4040-59a3-8db0-a1b47107412f"
+            },
+            {
+              "value": "879353c0-43bb-5f2e-bdff-b4400bec9d0d"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "201930000",
+            "y_nm": "58420000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground contacts on the same GND net. The library marks passive ground pads as power outputs; they are not opposing sources.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "681decc4-ab03-55ee-ac98-dc53e044e2b1"
+            },
+            {
+              "value": "5976bd63-4040-59a3-8db0-a1b47107412f"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "201930000",
+            "y_nm": "107950000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (U10000 Pin 11 and U10000 Pin 15) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "71636227-1e70-5a52-9da7-8aa1b567e7a8"
+            },
+            {
+              "value": "681decc4-ab03-55ee-ac98-dc53e044e2b1"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "201930000",
+            "y_nm": "118110000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "Both pins are ground connections (Y17000 Pin 2 and Y17000 Pin 4) tied to GND; the provider symbols type GND/EPAD/VSS pins as power outputs, so ERC sees two opposing power outputs. They are not sources. Release review 2026-10-05.",
+        "marker": {
+          "error_type": "ERCET_PIN_TO_PIN_ERROR",
+          "items": [
+            {
+              "value": "87bafd67-b972-5395-9504-b4cfaa6ffe46"
+            },
+            {
+              "value": "45e2527d-8ab2-52d4-a8da-973359d4c914"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "134620000",
+            "y_nm": "88900000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          },
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "6de8314a-006d-5872-8d0e-edae8835c48d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "The official RP2350B converter drives SVC_1V1_CORE from LX pin63 through L17300. This passive inductor separates ERC output ownership. All DVDD pins and VREG_FB are on the regulated output with the official bypass network.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "c430a766-809c-5624-8877-7eef1b36c898"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "48260000",
+            "y_nm": "90170000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "VREG_AVDD receives service3.3V through R17500=33ohm with C17314 bypass, as in the official RP2350B minimal circuit. The series resistor separates ERC driver ownership but carries the DC supply.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "624e6979-c134-549c-abd7-c770b8da05fb"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "116840000",
+            "y_nm": "52070000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "comment": "The standard SWD VTREF is sensed from service3.3V through R17507=1kohm. It is a probe reference, not an external target supply. The passive resistor prevents ERC power-driver propagation.",
+        "marker": {
+          "error_type": "ERCET_POWERPIN_NOT_DRIVEN",
+          "items": [
+            {
+              "value": "40aaa8f3-48ae-5e2f-ad64-fc681c9d823e"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "dae9787d-c48f-5fbc-8df3-a14687ac2926"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "210820000",
+            "y_nm": "45720000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "2c7dca27-cd9e-439a-b194-b62762883459"
+              },
+              {
+                "value": "dae9787d-c48f-5fbc-8df3-a14687ac2926"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "meta": {
+      "version": 1
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "conflicting_netclasses": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "empty_label_name": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_map_bad_pad": "error",
+      "pin_map_duplicate_pad": "error",
+      "pin_map_stale_pin": "warning",
+      "pin_map_unmapped_pin": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "variant_symbol_incompatible": "warning",
+      "variant_symbol_invalid": "error",
+      "wire_dangling": "error",
+      "wired_implicit_power": "warning"
+    }
+  },
+  "libraries": {
+    "pinned_design_block_libs": [],
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "rpi-mainboard.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.12,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.11,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "100Ω differential",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "clearance": 0.12,
+        "diff_pair_gap": 0.13,
+        "diff_pair_width": 0.15,
+        "name": "85Ω differential",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.12,
+        "diff_pair_gap": 0.13,
+        "diff_pair_width": 0.13,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "90Ω differential",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "diff_pair_width": 0.11,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HS_HDMI_EDP_100",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.11,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.13,
+        "diff_pair_via_gap": 0.15,
+        "diff_pair_width": 0.13,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HS_USB2_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.13,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_HEAVY",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_LOW",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.46,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_MID",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "clearance": 0.12,
+        "name": "RF50",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.16,
+        "tuning_profile": ""
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_chain_classes": {},
+    "net_chain_netclasses": {},
+    "net_colors": {},
+    "netclass_assignments": {},
+    "netclass_patterns": [
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_AUX_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_AUX_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L0_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L0_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L1_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L1_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L2_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L2_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L3_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Panel connector/EDP_L3_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_AUX_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_AUX_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L0_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L0_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L1_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L1_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L2_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L2_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L3_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_EDP_L3_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_CLK_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_CLK_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D0_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D0_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D1_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D1_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D2_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^NCS_HDMI_D2_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Flash, crystal, USB/EC_USB_LOCAL_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Flash, crystal, USB/EC_USB_LOCAL_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^EC_USB_RAW_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^EC_USB_RAW_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_CLK_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_CLK_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_RX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_RX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_TX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_PCIE_TX_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_D0_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_D0_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_D1_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_D1_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_NATIVE_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^CM5_USB2_NATIVE_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_0_RX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_0_RX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_0_TX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_0_TX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_1_RX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_1_RX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_1_TX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^CM5_USB3_1_TX_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_CLK_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_CLK_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX0_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX0_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX1_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX1_N$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX2_P$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^HDMI0_TX2_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_RX1_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_RX1_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_RX2_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_RX2_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J3_SS_RX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J3_SS_RX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J3_SS_TX_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J3_SS_TX_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_TX1_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_TX1_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_TX2_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB-C host port/J3_TX2_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^J3_USB2_D_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^J3_USB2_D_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_RX1_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_RX1_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_RX2_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_RX2_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_TX1_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_TX1_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_TX2_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^J4_TX2_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_EC_D_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_EC_D_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_INTERNAL_UP_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_INTERNAL_UP_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_KEYBOARD_D_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_KEYBOARD_D_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_WEBCAM_D_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB2_WEBCAM_D_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB 3 hub/USB_HUB_DN1_TX_RAW_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB 3 hub/USB_HUB_DN1_TX_RAW_N$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB 3 hub/USB_HUB_UP_TX_RAW_P$"
+      },
+      {
+        "netclass": "90Ω differential",
+        "pattern": "^/USB 3 hub/USB_HUB_UP_TX_RAW_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service MCU/SVC_USB_RAW_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service MCU/SVC_USB_RAW_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service USB hub/SVC_HUB_CM5_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service USB hub/SVC_HUB_CM5_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service USB hub/SVC_HUB_MCU_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Service USB hub/SVC_HUB_MCU_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^SVC_USB_MCU_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^SVC_USB_MCU_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB_SERVICE_UP_N$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^USB_SERVICE_UP_P$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/CM5_USB2_(D0|D1|NATIVE)_[PN]$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/USB2_(EC|KEYBOARD|WEBCAM)_D_[PN]$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/Power \\+ USB Architecture/USB Host \\+ Expansion Ports/J[34]_USB2_D_[PN]$"
+      },
+      {
+        "netclass": "HS_USB2_90",
+        "pattern": "^/EC Control and Service/EC_USB_D[PM]_RAW$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Display/DPTX[0-3]_[PN]$"
+      },
+      {
+        "netclass": "HS_HDMI_EDP_100",
+        "pattern": "^/Display/AUX_[PN]$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^VSYS$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^VADP$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^BATT_RAW$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHARGE_BAY_VBUS_RAW$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHG_CONVERTER_IN$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHG_CONVERTER_OUT$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^/USB-C charge port/J1_VBUS_UNPROTECTED$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^/USB-C charge port/BCR_COMMON_SOURCE$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^\\+5V_MAIN$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^\\+5V_USB$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^\\+3V3_SSD$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHG_PHASE1$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHG_PHASE2$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^CHG_BAT_FET_DRAIN$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^/Main 5 V/U100_SW$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^Net-\\(U16000-SW\\)$"
+      },
+      {
+        "netclass": "PWR_HEAVY",
+        "pattern": "^SSD3V3_REG$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^\\+3V3_MAIN$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^\\+5V_SPK$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^\\+1V1_USB_CORE$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^/Hub supply and reset/USB_CORE_SW$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^PANEL_3V3$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^J[34]_VBUS$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^/Main 3\\.3 V/U101_SW$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^PANEL_BL_POWER$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^/Backlight supply/BL_SW$"
+      },
+      {
+        "netclass": "PWR_MID",
+        "pattern": "^BL_SHUNT_P$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+3V3_EC_AON$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^SERVICE_VBUS_RAW$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+5V_SERVICE$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+3V3_SVC$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+3V3_EC$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+1V8_"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+1V1_"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^\\+3V3_NVME_AUX$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^SVC_HUB_VDD"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^USB_HUB_VDD"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^NCS_AVDD12$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^NCS_AVDD33$"
+      },
+      {
+        "netclass": "PWR_LOW",
+        "pattern": "^/Display/NCS_DVDD"
+      }
+    ]
+  },
+  "pcbnew": {
+    "find_by_properties": {
+      "recent_queries": []
+    },
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "include_byte_order_mark": false,
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        }
+      ],
+      "filter_scope": "reference",
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": false,
+      "name": "",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "bus_aliases": {
+      "GPIO": [
+        "GPIO_{1}",
+        "GPIO_{2}",
+        "GPIO_{3}",
+        "GPIO_{4}",
+        "GPIO_{5}",
+        "GPIO_{6}",
+        "GPIO_{7}",
+        "GPIO_{8}",
+        "GPIO_{9}",
+        "GPIO_{10}",
+        "GPIO_{11}",
+        "GPIO_{12}",
+        "GPIO_{13}",
+        "GPIO_{14}",
+        "GPIO_{15}",
+        "GPIO_{16}",
+        "GPIO_{17}",
+        "GPIO_{18}",
+        "GPIO_{19}",
+        "GPIO_{20}",
+        "GPIO_{21}",
+        "GPIO_{22}",
+        "GPIO_{23}",
+        "GPIO_{24}",
+        "GPIO_{25}",
+        "GPIO_{26}",
+        "GPIO_{0}"
+      ],
+      "I^{2}C": [
+        "I^{2}C_{SCL}",
+        "I^{2}C_{SDA}"
+      ],
+      "MIPI0": [
+        "MIPI0_{D0}+",
+        "MIPI0_{D0}-",
+        "MIPI0_{D1}+",
+        "MIPI0_{D1}-",
+        "MIPI0_{D2}+",
+        "MIPI0_{D2}-",
+        "MIPI0_{D3}+",
+        "MIPI0_{D3}-",
+        "MIPI0_{CLK}+",
+        "MIPI0_{CLK}-"
+      ],
+      "MIPI1": [
+        "MIPI1_{D0}+",
+        "MIPI1_{D0}-",
+        "MIPI1_{D1}+",
+        "MIPI1_{D1}-",
+        "MIPI1_{D2}+",
+        "MIPI1_{D2}-",
+        "MIPI1_{D3}+",
+        "MIPI1_{D3}-",
+        "MIPI1_{CLK}+",
+        "MIPI1_{CLK}-"
+      ],
+      "PCIe": [
+        "PCIe_{CLK}-",
+        "PCIe_{CLK}+",
+        "PCIe_{Tx}-",
+        "PCIe_{Tx}+",
+        "PCIe_{Rx}-",
+        "PCIe_{Rx}+",
+        "PCIe_{~{CLKREQ}}",
+        "PCIe_{~{WAKE}}",
+        "PCIe_{PWREN}",
+        "PCIe_{~{RST}}"
+      ],
+      "SD": [
+        "SD_{CLK}",
+        "SD_{DAT0}",
+        "SD_{DAT1}",
+        "SD_{DAT2}",
+        "SD_{DAT3}",
+        "SD_{DAT4}",
+        "SD_{DAT5}",
+        "SD_{DAT6}",
+        "SD_{DAT7}",
+        "SD_{CMD}",
+        "SD_{VDD_Override}",
+        "SD_{PWRON}"
+      ],
+      "USB2": [
+        "USB2+",
+        "USB2-",
+        "USB2_{OTG-ID}",
+        "VBUS_{EN}"
+      ],
+      "USB2_{0}": [
+        "USB2_{0}+",
+        "USB2_{0}-"
+      ],
+      "USB2_{1}": [
+        "USB2_{1}+",
+        "USB2_{1}-"
+      ],
+      "USB2_{2}": [
+        "USB2_{2}+",
+        "USB2_{2}-"
+      ],
+      "USB2_{3}": [
+        "USB2_{3}+",
+        "USB2_{3}-"
+      ],
+      "USB3_{0}": [
+        "USB3_{0}_{Rx}+",
+        "USB3_{0}_{Rx}-",
+        "USB3_{0}_{D}+",
+        "USB3_{0}_{D}-",
+        "USB3_{0}_{Tx}+",
+        "USB3_{0}_{Tx}-"
+      ],
+      "USB3_{1}": [
+        "USB3_{1}_{Rx}+",
+        "USB3_{1}_{Rx}-",
+        "USB3_{1}_{D}+",
+        "USB3_{1}_{D}-",
+        "USB3_{1}_{Tx}+",
+        "USB3_{1}_{Tx}-"
+      ]
+    },
+    "compare_symbols": {
+      "dnp_flags": false,
+      "exclude_from_board_flags": true,
+      "exclude_from_bom_flags": false,
+      "exclude_from_position_file_flags": true,
+      "extra_fields": false,
+      "field_positions": false,
+      "field_styles": false,
+      "field_texts": true,
+      "field_visibilities": false,
+      "missing_fields": true,
+      "pin_alt_function_definitions": true,
+      "pin_name_number_visibilities": false
+    },
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "show_dnp_markers": true,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "rpi-mainboard.kicad_sch",
+        "name": "rpi-mainboard",
+        "uuid": "2c7dca27-cd9e-439a-b194-b62762883459"
+      }
+    ],
+    "used_designators": "",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "2c7dca27-cd9e-439a-b194-b62762883459",
+      "Root"
+    ],
+    [
+      "2dd73f0b-e2c9-5737-a8c4-cc780bdf290d",
+      "USB-C charge port"
+    ],
+    [
+      "236c1fd5-2579-5ded-b18b-be8851554f3f",
+      "Always-on 3.3 V"
+    ],
+    [
+      "9bf81c1d-ae17-524d-9768-4c35163e7dc9",
+      "CM5 audio, HDMI, 5 V"
+    ],
+    [
+      "f3359eee-8b87-5312-9706-224f8d91b27f",
+      "USB 3 hub"
+    ],
+    [
+      "63429553-1be6-5318-b295-66c2b76b09a1",
+      "HDMI input"
+    ],
+    [
+      "9cd76e44-fd75-53cf-941e-a131c4aefb3b",
+      "USB PD controller"
+    ],
+    [
+      "22ebad97-8924-55e9-9285-335946ee0db4",
+      "Main 5 V"
+    ],
+    [
+      "54c5f683-0dba-5daa-9027-260cd631eba9",
+      "CM5 USB, PCIe, control"
+    ],
+    [
+      "7311a1e6-4b0d-5fa7-b98f-443394fb87ca",
+      "Hub supply and reset"
+    ],
+    [
+      "57d477b8-c393-5d0e-8a68-f3f2dcdcf46b",
+      "HDMI to eDP bridge"
+    ],
+    [
+      "54885f33-ac40-5b9b-ace2-254fcc1e2d22",
+      "Charger power stage"
+    ],
+    [
+      "d21bffc6-a0f1-5467-a796-7b807c60d7cc",
+      "Main 3.3 V"
+    ],
+    [
+      "981678e6-fadd-56b3-bffc-3bdd43ae6ecd",
+      "SSD power"
+    ],
+    [
+      "c1056704-7507-5cdb-958e-dc3e1ae7b41c",
+      "USB-C host port"
+    ],
+    [
+      "366e6cb7-5748-5f55-a073-6ba45fd58843",
+      "Bridge supplies"
+    ],
+    [
+      "574878c6-bfb2-59da-9c7e-414c72bba63a",
+      "Charger controller"
+    ],
+    [
+      "973a1c60-d2de-5aed-be2d-3e0d38cff4d9",
+      "Rails check, CM5 start"
+    ],
+    [
+      "ae34467d-2467-53bb-9658-d9edc25e6cf0",
+      "SSD socket"
+    ],
+    [
+      "89bbdd97-a70f-5eb3-9126-e93d9d29a33c",
+      "Port power, permission"
+    ],
+    [
+      "13b32030-fba8-5813-9f31-3fe3d4af1af9",
+      "Bridge filters"
+    ],
+    [
+      "27f57fc7-ae96-5fbc-a6c4-34864eec6eb3",
+      "Battery and bypass"
+    ],
+    [
+      "a70c6216-016d-5c6a-8b66-4d665673cf86",
+      "Power flags for the checks"
+    ],
+    [
+      "cd568040-25ce-504a-9723-e67a6553c340",
+      "SSD reset and wake"
+    ],
+    [
+      "e788abfb-b172-5e47-afc5-6b260a2ba0d0",
+      "USB-C service port"
+    ],
+    [
+      "7d1578ce-8111-5c99-a40a-8927a61cac8b",
+      "Panel connector"
+    ],
+    [
+      "f70ba1fa-cce0-5de5-8496-1394f6c80783",
+      "Panel 3.3 V"
+    ],
+    [
+      "22ede3d1-76d2-5f6b-9ea9-0ebd016f5582",
+      "Backlight supply"
+    ],
+    [
+      "31f91c19-646e-50fa-9b66-d57f65c11cce",
+      "Request buffers"
+    ],
+    [
+      "c3a7996a-8232-55c4-9f88-7d8b2b62df22",
+      "Sequencing"
+    ],
+    [
+      "608fb542-8c69-5735-b1c0-7bc1adfaf156",
+      "EC microcontroller"
+    ],
+    [
+      "4c589d9d-a29d-5e4d-beb2-f99413ed4624",
+      "Input cover connector"
+    ],
+    [
+      "eac6d4d2-366a-5b1a-83c5-f6d15e88fba2",
+      "Speaker amplifiers"
+    ],
+    [
+      "dfa0217b-872f-5af0-9303-18b3c9d97255",
+      "System overview"
+    ],
+    [
+      "633f0a27-76e8-5039-8552-b54a2a07198d",
+      "Service supplies"
+    ],
+    [
+      "4afca0ed-755e-5266-a5c4-a1a82e5e3a05",
+      "Flash, crystal, USB"
+    ],
+    [
+      "ec634468-41b7-5262-b697-aae28de328b0",
+      "Key scan, touchpad"
+    ],
+    [
+      "bfb4ce0e-0f9b-5c0e-a3f6-a96e3e2e526c",
+      "Webcam connector"
+    ],
+    [
+      "6de8314a-006d-5872-8d0e-edae8835c48d",
+      "Service USB hub"
+    ],
+    [
+      "c4335f26-7869-5a1c-9ead-6e7497e9e587",
+      "EC reset"
+    ],
+    [
+      "7670a33e-d8fa-5cf2-900e-30dc2f67930a",
+      "Lid, LEDs, power button"
+    ],
+    [
+      "013cb67c-e7eb-54de-9569-7734c6ca611e",
+      "Webcam level shifters"
+    ],
+    [
+      "28a1e214-5ce8-53bb-ab6a-f68e6da42e2e",
+      "Service MCU"
+    ],
+    [
+      "0299f80e-0d6a-5930-98fa-9b75f26b307f",
+      "I/O expander, I2C mux"
+    ],
+    [
+      "dae9787d-c48f-5fbc-8df3-a14687ac2926",
+      "Flash, reset, SWD"
+    ],
+    [
+      "1d5d9c47-3205-5ca9-a77b-238c4ede8968",
+      "Debug connectors"
+    ],
+    [
+      "848546b6-ef20-5c56-9cf9-56746b425608",
+      "EC UART and SWD access"
+    ],
+    [
+      "2b9196f4-5c02-550a-bf19-52e369e1053b",
+      "UART to the CM5"
+    ],
+    [
+      "7763ae65-45e5-571c-a3f8-f4b90b388c89",
+      "EC bus isolators"
+    ],
+    [
+      "133e5256-757a-5fe2-9ee8-c45fa9e1dee4",
+      "Recovery outputs"
+    ],
+    [
+      "9f523f7d-14a4-5185-839a-579243538ff4",
+      "Power monitors"
+    ],
+    [
+      "4a3637c4-cd6c-5a1e-8325-a77f69ace9b0",
+      "Start-up timing"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 2
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}

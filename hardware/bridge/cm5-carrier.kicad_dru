@@ -1,0 +1,40 @@
+(version 1)
+
+# CM5 rigid bridge, 0.4 mm 4-layer (F.Cu sig / In1.Cu GND / In2.Cu GND / B.Cu sig+connectors).
+# Controlled-impedance pairs run on the outer layers only, referenced to the adjacent GND plane.
+
+(rule "pair skew"
+  (condition "A.inDiffPair('*')")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+(rule "high-speed pairs stay on outer layers"
+  (layer inner)
+  (condition "A.NetClass == 'HS90_USB3_PCIE' || A.NetClass == 'HS90_USB2' || A.NetClass == 'HS100_HDMI' || A.NetClass == 'HS100_MIPI'")
+  (constraint disallow track))
+
+(rule "high-speed pair width on outer layers"
+  (layer outer)
+  (condition "A.NetClass == 'HS90_USB3_PCIE' || A.NetClass == 'HS90_USB2'")
+  (constraint track_width (min 0.13mm) (max 0.13mm)))
+
+(rule "100 ohm pair width on outer layers"
+  (layer outer)
+  (condition "A.NetClass == 'HS100_HDMI' || A.NetClass == 'HS100_MIPI'")
+  (constraint track_width (min 0.11mm) (max 0.11mm)))
+
+(rule "0.4 mm pitch fan-out stubs"
+  (condition "A.Type == 'Track' && (A.NetClass == 'Default' || A.NetClass == 'LOWSPEED')")
+  (constraint track_width (min 0.09mm)))
+
+# Pair members sit at the 0.4 mm contact pitch or closer; the 0.15 mm class clearance is for
+# neighbouring nets. Over the 0.0994 mm prepreg the pairs are only weakly coupled, so the
+# in-pair spacing is set by the pad pitch rather than by the class gap.
+(rule "clearance within a pair"
+  (condition "A.isCoupledDiffPair()")
+  (constraint clearance (min 0.1mm)))
+
+# 0.3/0.15 mm vias (JLCPCB multilayer minimum 0.15 mm hole): staggered two-column fan-outs at 0.4 mm pitch.
+(rule "fan-out vias"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.3mm))
+  (constraint hole_size (min 0.15mm)))

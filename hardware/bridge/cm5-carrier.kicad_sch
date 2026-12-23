@@ -1,0 +1,497 @@
+(kicad_sch
+	(version 20260830)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "85eb1dba-5b46-416e-9036-26e4abca073e")
+	(paper "A4")
+	(title_block
+		(title "CM5 bridge")
+		(date "2026-10-20")
+		(rev "Y47")
+		(company "Freework")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 17.78 17.78)
+		(end 278.13 104.14)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "111b84b6-41bf-53db-a1c2-2da5735a5d65")
+	)
+	(text "Y47 rigid bridge: carries a Compute Module 5 over the mainboard"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 0 0 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "963e07f5-b6e7-5f4e-9980-94d826d7e799")
+	)
+	(sheet
+		(at 109.22 45.72)
+		(size 77.47 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8a962b75-76b1-5e77-9140-4eb3b3fa7ecf")
+		(property "Sheetname" "CM5 sockets"
+			(at 111.125 47.12 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "bridge_cm5.kicad_sch"
+			(at 109.22 74.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cm5-carrier"
+				(path "/85eb1dba-5b46-416e-9036-26e4abca073e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "J1: module contacts 1 to 100"
+		(exclude_from_sim no)
+		(at 111.125 52.32 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "56576545-9da8-5039-b76c-9dd771d7969a")
+	)
+	(text "J2: module contacts 101 to 200"
+		(exclude_from_sim no)
+		(at 111.125 54.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa185ae2-ca27-5e0d-be3e-c3bbf260103e")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 111.125 56.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0061c187-482d-5b1a-862e-e0a67908b66a")
+	)
+	(text "A Compute Module 5 (or CM5 Lite) plugs in here."
+		(exclude_from_sim no)
+		(at 111.125 58.92 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "68aace45-1623-59b2-b212-e31f5de1a163")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 185.49 48.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f0d2ffa-e36d-5d82-85c0-70e44baef840")
+	)
+	(sheet
+		(at 27.94 45.72)
+		(size 60.96 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7bc2d561-6a68-5fbf-8cc0-9f2fcc973297")
+		(property "Sheetname" "Headers A and B"
+			(at 29.845 47.12 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "bridge_headers_ab.kicad_sch"
+			(at 27.94 74.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cm5-carrier"
+				(path "/85eb1dba-5b46-416e-9036-26e4abca073e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "J3 (A) to mainboard J14010: Ethernet, I2S audio, GPIO"
+		(exclude_from_sim no)
+		(at 29.845 52.32 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "62caeeb3-41a4-54ca-b5f8-8182e9025e7a")
+	)
+	(text "J4 (B) to mainboard J14011: HDMI 0, SD"
+		(exclude_from_sim no)
+		(at 29.845 54.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b91772a-8170-51f9-a8ff-d10a2906248c")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 29.845 56.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6c99a7d-9c7f-5b95-b391-0c7b65170cde")
+	)
+	(text "5 V from the mainboard, with 40 uF on the bridge"
+		(exclude_from_sim no)
+		(at 29.845 58.92 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bb3660c-8320-5fc5-afca-8cc0678f3120")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 87.7 48.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8286863f-f50e-5e30-9c86-db99019e9dd7")
+	)
+	(sheet
+		(at 207.01 45.72)
+		(size 60.96 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "88317ee8-d78d-5058-9b37-e41ab8babc09")
+		(property "Sheetname" "Headers C and D"
+			(at 208.915 47.12 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "bridge_headers_cd.kicad_sch"
+			(at 207.01 74.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cm5-carrier"
+				(path "/85eb1dba-5b46-416e-9036-26e4abca073e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "J5 (C) to mainboard J14012: USB 2, USB 3, camera 0"
+		(exclude_from_sim no)
+		(at 208.915 52.32 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "402b6c3d-0254-52a2-958d-fa828425cee8")
+	)
+	(text "J6 (D) to mainboard J14013: PCIe, HDMI 1, camera 1,"
+		(exclude_from_sim no)
+		(at 208.915 54.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea3c122e-2e6a-5d17-b7e8-76f4e188faa9")
+	)
+	(text "EC and service signals"
+		(exclude_from_sim no)
+		(at 208.915 56.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "30c77b6d-3370-54b6-9fa7-972909fba66f")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 208.915 58.92 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ef744dc-bc64-586c-89d2-819400eec573")
+	)
+	(text "GPIO bank supply link (3.3 V)"
+		(exclude_from_sim no)
+		(at 208.915 61.12 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8046dce-8607-584f-bede-a1e37fa5a2fc")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 266.77 48.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "bfeb575a-c6c5-51d4-aa70-a26366e99efb")
+	)
+	(polyline
+		(pts
+			(xy 88.9 59.69)
+			(xy 109.22 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "644ebf11-a7b3-5ced-92c6-511330d54492")
+	)
+	(polyline
+		(pts
+			(xy 109.22 59.69)
+			(xy 107.62 59.09)
+			(xy 107.62 60.29)
+			(xy 109.22 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 170 1)
+		)
+		(uuid "0ed702fc-cdde-572c-8903-a5b1b3164516")
+	)
+	(polyline
+		(pts
+			(xy 88.9 59.69)
+			(xy 90.5 60.29)
+			(xy 90.5 59.09)
+			(xy 88.9 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 170 1)
+		)
+		(uuid "75b23604-9185-5fd6-84db-1c27eb18b5fb")
+	)
+	(polyline
+		(pts
+			(xy 207.01 59.69)
+			(xy 186.69 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6d64b5cf-0ca0-5f9f-8331-aaed2c7e4ea8")
+	)
+	(polyline
+		(pts
+			(xy 186.69 59.69)
+			(xy 188.29 60.29)
+			(xy 188.29 59.09)
+			(xy 186.69 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 170 1)
+		)
+		(uuid "4ccc0398-98cf-56db-b4ad-e4968d4de685")
+	)
+	(polyline
+		(pts
+			(xy 207.01 59.69)
+			(xy 205.41 59.09)
+			(xy 205.41 60.29)
+			(xy 207.01 59.69)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 0 170 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 170 1)
+		)
+		(uuid "4cd52478-7501-5042-86db-83fa6036f7b5")
+	)
+	(text "The bridge has no active parts. Every net between pages is a global label with the same name on each page."
+		(exclude_from_sim no)
+		(at 27.94 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93a2893b-af28-56de-9c2c-61812fd266ca")
+	)
+	(text "Net names match the mainboard, so a signal can be followed from the module to the chip that uses it."
+		(exclude_from_sim no)
+		(at 27.94 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae40bfa4-589d-5cc8-8863-77b92f8ef254")
+	)
+	(text "87 signals the mainboard does not use are drawn here but have no copper on the board."
+		(exclude_from_sim no)
+		(at 27.94 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fcf1625-29db-5105-99f4-280539e57f9e")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
